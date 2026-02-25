@@ -7,7 +7,7 @@ This project allows users to:
 - 📅 View weather data by month
 - 📊 View yearly temperature statistics (Min, Avg, Max)
 
----
+
 
 🚀 Live Features
 
@@ -18,7 +18,7 @@ This project allows users to:
 - Monthly statistics calculation
 - Beginner-friendly architecture
 
----
+
 
 🛠️ Tech Stack
 
